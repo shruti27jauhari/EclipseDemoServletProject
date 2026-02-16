@@ -1,0 +1,23 @@
+# Build outputs
+/build/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+
+# Java compiled files
+*.class
+
+# Maven/Gradle
+target/
+.gradle/
+
+# Tomcat/Servers config
+*.log
+logs/
+work/
